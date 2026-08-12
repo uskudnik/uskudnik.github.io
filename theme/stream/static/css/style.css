@@ -1,0 +1,164 @@
+/* LaTeX-style typography with a green nature palette. */
+
+@font-face {
+  font-family: "Latin Modern";
+  src: url("../fonts/LM-regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Latin Modern";
+  src: url("../fonts/LM-bold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Latin Modern";
+  src: url("../fonts/LM-italic.woff2") format("woff2");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Latin Modern";
+  src: url("../fonts/LM-bold-italic.woff2") format("woff2");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --paper: #fcfcfa;
+  --ink: #1c2321;
+  --pine: #1f513f;
+  --moss: #3a7a5c;
+  --stream: #eef4f0;
+  --rule: #c9d6cd;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #161b18;
+    --ink: #d9e2dc;
+    --pine: #8fc7a9;
+    --moss: #6fae8d;
+    --stream: #1e2622;
+    --rule: #33403a;
+  }
+}
+
+html {
+  background: var(--paper);
+}
+
+body {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+  font-family: "Latin Modern", Georgia, "Times New Roman", serif;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--ink);
+  text-align: justify;
+  hyphens: auto;
+}
+
+h1, h2, h3 {
+  color: var(--pine);
+  line-height: 1.25;
+  text-align: left;
+  margin: 2rem 0 0.75rem;
+}
+h1 { font-size: 1.9rem; }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.15rem; }
+
+a {
+  color: var(--moss);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+.site-header {
+  border-bottom: 2px solid var(--pine);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+.site-header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.site-name {
+  font-weight: bold;
+  color: var(--pine);
+}
+
+.post-meta {
+  color: var(--moss);
+  font-style: italic;
+  text-align: left;
+  margin-top: -0.5rem;
+}
+
+.post-list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+.post-list li {
+  margin: 0.5rem 0;
+}
+.post-list time {
+  font-variant-numeric: tabular-nums;
+  color: var(--moss);
+  margin-right: 0.75rem;
+}
+
+code, pre {
+  font-family: "Menlo", "Consolas", "DejaVu Sans Mono", monospace;
+  font-size: 0.85em;
+}
+code {
+  background: var(--stream);
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
+}
+pre {
+  background: var(--stream);
+  border-left: 3px solid var(--moss);
+  padding: 0.75rem 1rem;
+  overflow-x: auto;
+  text-align: left;
+  line-height: 1.45;
+}
+pre code {
+  background: none;
+  padding: 0;
+}
+
+blockquote {
+  margin: 1rem 0 1rem 1rem;
+  padding-left: 1rem;
+  border-left: 3px solid var(--rule);
+  font-style: italic;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 2rem 0;
+}
+
+.site-footer {
+  margin-top: 3rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--rule);
+  text-align: left;
+  color: var(--moss);
+}

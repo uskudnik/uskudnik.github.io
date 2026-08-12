@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}{{ article.title|striptags }} — {{ SITENAME }}{% endblock %}
+{% block content %}
+<article>
+  <h1>{{ article.title }}</h1>
+  <p class="post-meta"><time datetime="{{ article.date.isoformat() }}">{{ article.date.strftime("%B %-d, %Y") }}</time></p>
+  {{ article.content }}
+</article>
+{% endblock %}

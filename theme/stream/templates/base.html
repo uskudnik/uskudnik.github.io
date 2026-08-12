@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="{{ DEFAULT_LANG }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ SITENAME }}{% endblock %}</title>
+  <link rel="stylesheet" href="{{ SITEURL }}/theme/css/style.css">
+  <link rel="stylesheet" href="{{ SITEURL }}/theme/css/pygments.css">
+  {% if FEED_ALL_ATOM %}
+  <link rel="alternate" type="application/atom+xml" title="{{ SITENAME }}" href="{{ FEED_DOMAIN }}/{{ FEED_ALL_ATOM }}">
+  {% endif %}
+</head>
+<body>
+  <header class="site-header">
+    <nav>
+      <a class="site-name" href="{{ SITEURL }}/">{{ SITENAME }}</a>
+      <a href="{{ SITEURL }}/blog/">Blog</a>
+    </nav>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="site-footer">
+    <a href="{{ GITHUB_URL }}">GitHub</a> ·
+    <a href="{{ LINKEDIN_URL }}">LinkedIn</a>
+    {% if FEED_ALL_ATOM %} · <a href="{{ FEED_DOMAIN }}/{{ FEED_ALL_ATOM }}">Feed</a>{% endif %}
+  </footer>
+</body>
+</html>
