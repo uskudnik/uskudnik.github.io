@@ -1,0 +1,31 @@
+[tools]
+uv = "latest"
+
+[tasks.install]
+description = "Install dependencies"
+run = "uv sync"
+
+[tasks.dev]
+description = "Serve the site at http://localhost:8000 with auto-reload"
+run = "uv run pelican --listen --autoreload content -s pelicanconf.py -o output"
+
+[tasks.build]
+description = "Build the production site into output/"
+run = "uv run pelican content -s publishconf.py -o output"
+
+[tasks.test]
+description = "Run the build tests"
+run = "uv run pytest"
+
+[tasks.clean]
+description = "Remove the output directory"
+run = "rm -rf output"
+
+[tasks.new-post]
+description = "Create a blog post: mise run new-post -- <slug>"
+run = '''
+slug="${1:?usage: mise run new-post -- <slug>}"
+f="content/blog/$(date +%Y-%m-%d)-${slug}.md"
+printf 'Title: %s\nDate: %s\nSlug: %s\n\nWrite here.\n' "$slug" "$(date '+%Y-%m-%d %H:%M')" "$slug" > "$f"
+echo "created $f"
+'''
