@@ -8,7 +8,8 @@ I am a software engineer. I build and operate backend systems.
 
 [GitHub](https://github.com/uskudnik) ·
 [LinkedIn](https://www.linkedin.com/in/urbanskudnik/) ·
-[Blog](/blog/)
+[Blog](/blog/) ·
+[Silly little projects](/silly-little-projects/)
 
 ## Experience
 
