@@ -54,3 +54,18 @@ def test_silly_little_projects_page_renders_and_is_in_nav(output: Path):
     assert "curiosity" in page
     index = (output / "index.html").read_text()
     assert 'href="/silly-little-projects/"' in index
+
+
+def test_production_build_has_no_root_relative_links(tmp_path: Path):
+    """With SITEURL set to a subpath, every internal link must carry it."""
+    out = tmp_path / "prod"
+    subprocess.run(
+        [sys.executable, "-m", "pelican", "content", "-s", "publishconf.py", "-o", str(out)],
+        cwd=REPO,
+        check=True,
+    )
+    for html in out.rglob("*.html"):
+        assert 'href="/' not in html.read_text(), html
+    index = (out / "index.html").read_text()
+    assert 'href="https://uskudnik.github.io/website/silly-little-projects/"' in index
+    assert 'href="https://uskudnik.github.io/website/blog/"' in index
