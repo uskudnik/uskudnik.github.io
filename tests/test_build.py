@@ -4,6 +4,7 @@ These tests verify the intent of the site, not Pelican internals:
 - The CV page is the site root, with the owner's name and profile links.
 - Blog posts render under /blog/<slug>/ with highlighted code.
 - The blog index lists the posts.
+- The "Silly little projects" page renders and is linked from the header.
 """
 
 import subprocess
@@ -45,3 +46,11 @@ def test_sample_post_renders_with_highlighted_code(output: Path):
 def test_blog_index_lists_posts(output: Path):
     blog = (output / "blog" / "index.html").read_text()
     assert 'href="/blog/hello-world/"' in blog
+
+
+def test_silly_little_projects_page_renders_and_is_in_nav(output: Path):
+    page = (output / "silly-little-projects" / "index.html").read_text()
+    assert "<h1>Silly little projects</h1>" in page
+    assert "curiosity" in page
+    index = (output / "index.html").read_text()
+    assert 'href="/silly-little-projects/"' in index

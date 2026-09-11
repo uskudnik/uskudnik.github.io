@@ -6,6 +6,8 @@ CV/intro page and blog for Urban Skudnik. Static site, built with
 ## Layout
 
 - `content/pages/index.md` — the CV page, served at the site root.
+- `content/pages/silly-little-projects.md` — the "Silly little projects"
+  page, served at `/silly-little-projects/`.
 - `content/blog/*.md` — blog posts, served at `/blog/<slug>/`.
 - `theme/stream/` — custom theme. LaTeX-style typography (vendored Latin
   Modern fonts), green palette, Pygments code highlighting.
