@@ -5,7 +5,7 @@ URL:
 
 I am a software engineer. I build and operate backend systems, and like chatting about data engineering and distributed systems.
 
-These days I’m building AWS- and Snowflake-based [SIEM](https://en.wikipedia.org/wiki/Security_information_and_event_management) that doesn’t bankrupt you.
+These days I’m [building](https://fencer.dev) AWS- and Snowflake-based [SIEM](https://en.wikipedia.org/wiki/Security_information_and_event_management) that doesn’t bankrupt you.
 
 In the past I’ve helped with due diligence for M&As, built and operated massive e-comm analytics platforms, integrated embedded analytics systems, integrated and deployed data integrations with 10 figure companies.
 
