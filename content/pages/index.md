@@ -9,6 +9,8 @@ These days I’m [building](https://fencer.dev) AWS- and Snowflake-based [SIEM](
 
 In the past I’ve helped with due diligence for M&As, built and operated massive e-comm analytics platforms, integrated embedded analytics systems, integrated and deployed data integrations with 10 figure companies.
 
+I take consulting projects, so [hit me up](mailto:urban.skudnik@gmail.com) if you have an interesting problem in mind!
+
 I like robots, especially the ones that take over chores.
 
 [GitHub](https://github.com/uskudnik) ·
