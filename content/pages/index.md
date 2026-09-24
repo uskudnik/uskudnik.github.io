@@ -15,16 +15,9 @@ I take on consulting work. If you have a problem with data, infrastructure or re
 
 I like robots, especially the ones that do the chores.
 
+## Contact
+
 [GitHub](https://github.com/uskudnik) ·
 [LinkedIn](https://www.linkedin.com/in/urbanskudnik/) ·
 [Blog]({index}) ·
 [Silly little projects]({filename}/pages/silly-little-projects.md)
-
-## Experience
-
-**Company name** — Role, 20XX–present
-<!-- TODO: Add your positions. One short paragraph per position. -->
-
-## Contact
-
-Find me on [LinkedIn](https://www.linkedin.com/in/urbanskudnik/) or [GitHub](https://github.com/uskudnik).
