@@ -1,5 +1,7 @@
 # Personal website
 
+Live site: <https://uskudnik.github.io/website>
+
 CV/intro page and blog for Urban Skudnik. Static site, built with
 [Pelican](https://getpelican.com/) and published on GitHub Pages.
 
