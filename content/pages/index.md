@@ -14,10 +14,3 @@ Elsewhere I have done technical due diligence for mergers and acquisitions and r
 I take on consulting work. If you have a problem with data, infrastructure or reliability, [email me](mailto:urban.skudnik@gmail.com).
 
 I like robots, especially the ones that do the chores.
-
-## Contact
-
-[GitHub](https://github.com/uskudnik) ·
-[LinkedIn](https://www.linkedin.com/in/urbanskudnik/) ·
-[Blog]({index}) ·
-[Silly little projects]({filename}/pages/silly-little-projects.md)
