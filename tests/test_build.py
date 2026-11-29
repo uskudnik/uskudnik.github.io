@@ -2,8 +2,8 @@
 
 These tests verify the intent of the site, not Pelican internals:
 - The CV page is the site root, with the owner's name and profile links.
-- Blog posts render under /blog/<slug>/ with highlighted code.
-- The blog index lists the posts.
+- Blog posts render under /blog/<slug>/ without a publication date.
+- The blog index lists the posts, without dates.
 - The "Silly little projects" page renders and is linked from the header.
 """
 
@@ -34,18 +34,29 @@ def test_cv_page_is_site_root(output: Path):
     assert "https://github.com/uskudnik" in index
 
 
-def test_sample_post_renders_with_highlighted_code(output: Path):
-    post = (output / "blog" / "hello-world" / "index.html").read_text()
-    assert "<h1" in post
-    # Pygments wraps fenced code blocks in a div with class "highlight".
-    assert 'class="highlight"' in post
-    # Inline code must survive as <code>.
-    assert "<code>" in post
+def post_slugs() -> list[str]:
+    slugs = []
+    for md in sorted((REPO / "content" / "blog").glob("*.md")):
+        for line in md.read_text().splitlines():
+            if line.startswith("Slug:"):
+                slugs.append(line.split(":", 1)[1].strip())
+                break
+    return slugs
 
 
-def test_blog_index_lists_posts(output: Path):
+def test_posts_render_without_dates(output: Path):
+    for slug in post_slugs():
+        post = (output / "blog" / slug / "index.html").read_text()
+        assert "<h1" in post
+        # Publication dates are deliberately not shown.
+        assert "<time" not in post
+
+
+def test_blog_index_lists_posts_without_dates(output: Path):
     blog = (output / "blog" / "index.html").read_text()
-    assert 'href="/blog/hello-world/"' in blog
+    for slug in post_slugs():
+        assert f'href="/blog/{slug}/"' in blog
+    assert "<time" not in blog
 
 
 def test_silly_little_projects_page_renders_and_is_in_nav(output: Path):

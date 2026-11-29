@@ -5,7 +5,6 @@
 <ul class="post-list">
   {% for article in articles %}
   <li>
-    <time datetime="{{ article.date.isoformat() }}">{{ article.date.strftime("%Y-%m-%d") }}</time>
     <a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}</a>
   </li>
   {% endfor %}

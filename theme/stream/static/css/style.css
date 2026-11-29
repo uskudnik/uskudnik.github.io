@@ -105,13 +105,6 @@ a:hover {
   margin-left: 1rem;
 }
 
-.post-meta {
-  color: var(--moss);
-  font-style: italic;
-  text-align: left;
-  margin-top: -0.5rem;
-}
-
 .post-list {
   list-style: none;
   padding: 0;
@@ -119,11 +112,6 @@ a:hover {
 }
 .post-list li {
   margin: 0.5rem 0;
-}
-.post-list time {
-  font-variant-numeric: tabular-nums;
-  color: var(--moss);
-  margin-right: 0.75rem;
 }
 
 code, pre {
