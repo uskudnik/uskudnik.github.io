@@ -1,6 +1,6 @@
 # Personal website
 
-Live site: <https://uskudnik.github.io/website>
+Live site: <https://uskudnik.github.io>
 
 CV/intro page and blog for Urban Skudnik. Static site, built with
 [Pelican](https://getpelican.com/) and published on GitHub Pages.
@@ -51,12 +51,7 @@ sections.
 `.github/workflows/deploy.yml` runs the tests, builds the site, and deploys
 it to GitHub Pages on each push to `main`.
 
-One-time setup on GitHub:
-
-1. Create the repository and push this code to `main`.
-2. Open **Settings → Pages** and set **Source** to **GitHub Actions**.
-
-The `SITEURL` in `publishconf.py` is `https://uskudnik.github.io`. This is
-correct for a repository named `uskudnik.github.io`. For a different
-repository name, set `SITEURL` to
-`https://uskudnik.github.io/<repository-name>`.
+The repository is `uskudnik/uskudnik.github.io`, so GitHub serves it as the
+user site at the domain root. **Settings → Pages → Source** is set to
+**GitHub Actions**, and `SITEURL` in `publishconf.py` is
+`https://uskudnik.github.io`.

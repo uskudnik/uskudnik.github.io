@@ -67,5 +67,5 @@ def test_production_build_has_no_root_relative_links(tmp_path: Path):
     for html in out.rglob("*.html"):
         assert 'href="/' not in html.read_text(), html
     index = (out / "index.html").read_text()
-    assert 'href="https://uskudnik.github.io/website/silly-little-projects/"' in index
-    assert 'href="https://uskudnik.github.io/website/blog/"' in index
+    assert 'href="https://uskudnik.github.io/silly-little-projects/"' in index
+    assert 'href="https://uskudnik.github.io/blog/"' in index
