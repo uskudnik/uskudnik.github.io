@@ -51,6 +51,9 @@
 
 html {
   background: var(--paper);
+  /* Every size below is in rem, so this scales text, headings, spacing
+     and the column width together. */
+  font-size: 150%;
 }
 
 body {
